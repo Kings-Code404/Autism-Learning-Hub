@@ -1,0 +1,72 @@
+/* ===========================
+   CSS RESET
+=========================== */
+
+*,
+*::before,
+*::after{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+    font-size:16px;
+}
+
+body{
+    min-height:100vh;
+    font-family:'Poppins',sans-serif;
+    -webkit-font-smoothing:antialiased;
+    text-rendering:optimizeLegibility;
+    overflow-x:hidden;
+}
+
+img{
+    display:block;
+    max-width:100%;
+}
+
+button,
+input,
+textarea,
+select{
+    font:inherit;
+}
+
+button{
+    border:none;
+    outline:none;
+    cursor:pointer;
+    background:none;
+}
+
+input,
+textarea{
+    outline:none;
+}
+
+ul{
+    list-style:none;
+}
+
+a{
+    text-decoration:none;
+    color:inherit;
+}
+
+table{
+    border-collapse:collapse;
+    border-spacing:0;
+}
+
+:focus-visible{
+    outline:3px solid #4F46E5;
+    outline-offset:3px;
+}
+
+::selection{
+    background:#4F46E5;
+    color:#fff;
+}

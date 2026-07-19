@@ -1,0 +1,42 @@
+[
+  {
+    "id":1,
+    "name":"Manas",
+    "level":1,
+    "progress":0,
+    "stars":0,
+    "activities":["Mouse","Paint","Typing Name","Phone","Two Letter Words"]
+  },
+  {
+    "id":2,
+    "name":"Abhishek Sharma",
+    "level":1,
+    "progress":0,
+    "stars":0,
+    "activities":["Mouse","Paint","Typing Name","Phone"]
+  },
+  {
+    "id":3,
+    "name":"Shikhar Srivastava",
+    "level":1,
+    "progress":0,
+    "stars":0,
+    "activities":["Paint Colour","Typing Name","Phone","Two Letter Words"]
+  },
+  {
+    "id":4,
+    "name":"Ayush Jain",
+    "level":1,
+    "progress":0,
+    "stars":0,
+    "activities":["Mouse","Paint","Typing Name","Phone","Two Letter Words"]
+  },
+  {
+    "id":5,
+    "name":"Prakher Panday",
+    "level":2,
+    "progress":0,
+    "stars":0,
+    "activities":["Shapes","Typing Sentences"]
+  }
+]

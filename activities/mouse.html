@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mouse Practice</title>
+
+    <link rel="stylesheet" href="../css/reset.css">
+    <link rel="stylesheet" href="../css/variables.css">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/mouse.css">
+</head>
+<body>
+
+<header class="header">
+
+    <div class="logo">
+
+        <div class="logo-icon">🖱️</div>
+
+        <div>
+
+            <h1>Mouse Practice</h1>
+
+            <p>Click the moving circle</p>
+
+        </div>
+
+    </div>
+
+</header>
+
+<main class="mouse-container">
+
+<div class="game-header">
+
+<h2>Mouse Training</h2>
+
+<p id="instruction">
+
+Click the blue circle.
+
+</p>
+
+</div>
+
+<div class="score-panel">
+
+<div>
+
+<h3>Score</h3>
+
+<h2 id="score">0</h2>
+
+</div>
+
+<div>
+
+<h3>Stars</h3>
+
+<h2 id="stars">0 ⭐</h2>
+
+</div>
+
+<div>
+
+<h3>Level</h3>
+
+<h2 id="level">1</h2>
+
+</div>
+
+<div>
+
+<h3>Time</h3>
+
+<h2 id="timer">60</h2>
+
+</div>
+
+</div>
+
+<div id="gameArea">
+
+    <div id="target"></div>
+
+    <div id="balloonContainer"></div>
+
+    <div id="dragContainer">
+        <div id="dropArea"></div>
+        <div id="shapeArea"></div>
+    </div>
+
+    <div id="colorContainer">
+        <div id="colorTargets"></div>
+        <div id="colorObjects"></div>
+    </div>
+
+</div>
+
+<div class="controls">
+
+<button id="nextLevel" class="btn primary">
+
+Next Level
+
+</button>
+
+<button onclick="location.href='../dashboard.html'" class="btn secondary">
+
+Back
+
+</button>
+
+</div>
+
+</main>
+
+<script src="../js/mouse.js"></script>
+
+</body>
+</html>
