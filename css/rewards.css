@@ -1,0 +1,1398 @@
+/* =====================================================
+   REWARDS PAGE
+   Autism Learning Hub
+=====================================================*/
+
+/* ===========================
+   PAGE LAYOUT
+=========================== */
+
+.rewards-page{
+
+    width:100%;
+
+    max-width:1400px;
+
+    margin:auto;
+
+    padding:30px;
+
+}
+
+/* ===========================
+   HEADER
+=========================== */
+
+.page-header{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:20px 40px;
+
+    background:var(--primary-color,#2563EB);
+
+    color:#fff;
+
+    box-shadow:0 8px 20px rgba(0,0,0,.15);
+
+}
+
+.header-left{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:20px;
+
+}
+
+.header-left h1{
+
+    font-size:32px;
+
+    font-weight:700;
+
+}
+
+.back-btn{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    padding:12px 20px;
+
+    border-radius:12px;
+
+    background:#fff;
+
+    color:#2563EB;
+
+    text-decoration:none;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+.back-btn:hover{
+
+    transform:translateY(-3px);
+
+}
+
+#refreshRewards{
+
+    padding:12px 24px;
+
+    border:none;
+
+    border-radius:12px;
+
+    background:#FACC15;
+
+    color:#222;
+
+    font-size:16px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+#refreshRewards:hover{
+
+    transform:scale(1.05);
+
+}
+
+/* ===========================
+   HERO
+=========================== */
+
+.reward-hero{
+
+    margin-top:35px;
+
+}
+
+.hero-card{
+
+    background:linear-gradient(
+
+        135deg,
+
+        #60A5FA,
+
+        #7C3AED,
+
+        #EC4899
+
+    );
+
+    color:#fff;
+
+    border-radius:25px;
+
+    padding:60px;
+
+    text-align:center;
+
+    box-shadow:0 20px 40px rgba(0,0,0,.15);
+
+}
+
+.hero-card h2{
+
+    font-size:42px;
+
+    margin-bottom:20px;
+
+}
+
+.hero-card p{
+
+    font-size:20px;
+
+    line-height:1.7;
+
+    max-width:700px;
+
+    margin:auto;
+
+}
+
+/* ===========================
+   SECTION TITLE
+=========================== */
+
+.section-title{
+
+    margin:50px 0 25px;
+
+}
+
+.section-title h2{
+
+    font-size:34px;
+
+    color:#1E293B;
+
+    margin-bottom:8px;
+
+}
+
+.section-title p{
+
+    color:#64748B;
+
+    font-size:18px;
+
+}
+
+/* ===========================
+   STATS GRID
+=========================== */
+
+.stats-grid{
+
+    display:grid;
+
+    grid-template-columns:
+
+    repeat(auto-fit,minmax(240px,1fr));
+
+    gap:25px;
+
+    margin-top:40px;
+
+}
+
+.stat-card{
+
+    background:#fff;
+
+    border-radius:22px;
+
+    padding:35px;
+
+    text-align:center;
+
+    box-shadow:0 12px 25px rgba(0,0,0,.08);
+
+    transition:.35s;
+
+}
+
+.stat-card:hover{
+
+    transform:translateY(-8px);
+
+}
+
+.stat-icon{
+
+    font-size:50px;
+
+    display:block;
+
+    margin-bottom:15px;
+
+}
+
+.stat-card h3{
+
+    color:#64748B;
+
+    margin-bottom:15px;
+
+    font-size:20px;
+
+}
+
+.stat-card h2{
+
+    font-size:40px;
+
+    color:#2563EB;
+
+}
+
+/* =====================================================
+   DAILY REWARD
+===================================================== */
+
+.daily-reward{
+
+    margin-top:50px;
+
+}
+
+.daily-card{
+
+    background:linear-gradient(
+        135deg,
+        #FDE68A,
+        #F59E0B
+    );
+
+    border-radius:24px;
+
+    padding:40px;
+
+    text-align:center;
+
+    color:#fff;
+
+    box-shadow:0 15px 35px rgba(245,158,11,.30);
+
+}
+
+.daily-card h3{
+
+    font-size:34px;
+
+    margin-bottom:20px;
+
+}
+
+.daily-card p{
+
+    font-size:18px;
+
+    max-width:650px;
+
+    margin:0 auto 30px;
+
+    line-height:1.7;
+
+}
+
+#claimRewardBtn{
+
+    padding:16px 40px;
+
+    border:none;
+
+    border-radius:14px;
+
+    background:#fff;
+
+    color:#F59E0B;
+
+    font-size:18px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+#claimRewardBtn:hover{
+
+    transform:translateY(-4px);
+
+    box-shadow:0 10px 20px rgba(0,0,0,.15);
+
+}
+
+/* =====================================================
+   BADGE GRID
+===================================================== */
+
+.badge-grid{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(180px,1fr));
+
+    gap:25px;
+
+}
+
+.badge-card{
+
+    background:#fff;
+
+    border-radius:20px;
+
+    padding:25px;
+
+    text-align:center;
+
+    box-shadow:0 10px 20px rgba(0,0,0,.08);
+
+    transition:.35s;
+
+    cursor:pointer;
+
+}
+
+.badge-card:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:0 20px 40px rgba(0,0,0,.15);
+
+}
+
+.badge-card img{
+
+    width:90px;
+
+    height:90px;
+
+    object-fit:contain;
+
+    margin-bottom:20px;
+
+}
+
+.badge-card h3{
+
+    font-size:20px;
+
+    color:#1E293B;
+
+    margin-bottom:8px;
+
+}
+
+.badge-card p{
+
+    color:#64748B;
+
+    font-size:15px;
+
+}
+
+.badge-card.locked{
+
+    opacity:.45;
+
+    filter:grayscale(100%);
+
+}
+
+/* =====================================================
+   TROPHY GALLERY
+===================================================== */
+
+.trophy-grid{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(220px,1fr));
+
+    gap:25px;
+
+}
+
+.trophy-card{
+
+    background:#fff;
+
+    border-radius:22px;
+
+    padding:30px;
+
+    text-align:center;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+    transition:.35s;
+
+}
+
+.trophy-card:hover{
+
+    transform:scale(1.05);
+
+}
+
+.trophy-card img{
+
+    width:120px;
+
+    height:120px;
+
+    object-fit:contain;
+
+    margin-bottom:20px;
+
+}
+
+.trophy-card h3{
+
+    font-size:24px;
+
+    color:#1E293B;
+
+    margin-bottom:10px;
+
+}
+
+.trophy-card span{
+
+    display:inline-block;
+
+    padding:8px 18px;
+
+    border-radius:30px;
+
+    background:#E0F2FE;
+
+    color:#0369A1;
+
+    font-size:15px;
+
+}
+
+/* =====================================================
+   COMMON REWARD CARD
+===================================================== */
+
+.reward-card{
+
+    background:#fff;
+
+    border-radius:20px;
+
+    padding:25px;
+
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+
+    transition:.3s;
+
+}
+
+.reward-card:hover{
+
+    transform:translateY(-6px);
+
+}
+
+.reward-card h3{
+
+    margin-bottom:15px;
+
+    color:#1E293B;
+
+}
+
+.reward-card p{
+
+    color:#64748B;
+
+    line-height:1.6;
+
+}
+
+/* =====================================================
+   FLOATING ANIMATION
+===================================================== */
+
+@keyframes floatReward{
+
+    0%{
+
+        transform:translateY(0);
+
+    }
+
+    50%{
+
+        transform:translateY(-8px);
+
+    }
+
+    100%{
+
+        transform:translateY(0);
+
+    }
+
+}
+
+.badge-card img,
+
+.trophy-card img{
+
+    animation:floatReward 3s ease-in-out infinite;
+
+}
+
+/* =====================================================
+   ACHIEVEMENT SECTION
+===================================================== */
+
+.achievement-section{
+
+    margin-top:60px;
+
+}
+
+.achievement-list{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:25px;
+
+}
+
+.achievement-item{
+
+    background:#fff;
+
+    padding:25px;
+
+    border-radius:20px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+}
+
+.achievement-header{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:15px;
+
+}
+
+.achievement-header span{
+
+    font-size:18px;
+
+    font-weight:600;
+
+    color:#1E293B;
+
+}
+
+/* =====================================================
+   PROGRESS BAR
+===================================================== */
+
+.progress-bar{
+
+    width:100%;
+
+    height:18px;
+
+    background:#E5E7EB;
+
+    border-radius:50px;
+
+    overflow:hidden;
+
+}
+
+.progress-fill{
+
+    width:0;
+
+    height:100%;
+
+    border-radius:50px;
+
+    background:linear-gradient(
+
+        90deg,
+
+        #22C55E,
+
+        #3B82F6,
+
+        #A855F7
+
+    );
+
+    transition:width .8s ease;
+
+}
+
+/* =====================================================
+   HISTORY SECTION
+===================================================== */
+
+.history-section{
+
+    margin-top:60px;
+
+}
+
+.history-list{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:20px;
+
+}
+
+.history-item{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:22px 25px;
+
+    background:#fff;
+
+    border-left:6px solid #2563EB;
+
+    border-radius:15px;
+
+    box-shadow:0 8px 18px rgba(0,0,0,.08);
+
+}
+
+.history-left{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:20px;
+
+}
+
+.history-icon{
+
+    font-size:34px;
+
+}
+
+.history-title{
+
+    font-size:18px;
+
+    font-weight:600;
+
+    color:#1E293B;
+
+}
+
+.history-date{
+
+    color:#64748B;
+
+    font-size:14px;
+
+}
+
+.history-points{
+
+    font-size:22px;
+
+    font-weight:bold;
+
+    color:#16A34A;
+
+}
+
+/* =====================================================
+   SUMMARY SECTION
+===================================================== */
+
+.summary-section{
+
+    margin-top:60px;
+
+}
+
+.summary-grid{
+
+    display:grid;
+
+    grid-template-columns:
+
+    repeat(auto-fit,minmax(220px,1fr));
+
+    gap:25px;
+
+}
+
+.summary-card{
+
+    background:#fff;
+
+    border-radius:20px;
+
+    padding:30px;
+
+    text-align:center;
+
+    box-shadow:0 10px 20px rgba(0,0,0,.08);
+
+    transition:.3s;
+
+}
+
+.summary-card:hover{
+
+    transform:translateY(-8px);
+
+}
+
+.summary-card h3{
+
+    color:#64748B;
+
+    margin-bottom:15px;
+
+    font-size:18px;
+
+}
+
+.summary-card h2{
+
+    color:#2563EB;
+
+    font-size:38px;
+
+    font-weight:700;
+
+}
+
+/* =====================================================
+   STREAK CARD
+===================================================== */
+
+.streak-card{
+
+    background:linear-gradient(
+
+        135deg,
+
+        #FB923C,
+
+        #EF4444
+
+    );
+
+    color:#fff;
+
+    border-radius:20px;
+
+    padding:35px;
+
+    text-align:center;
+
+    box-shadow:0 15px 35px rgba(239,68,68,.25);
+
+}
+
+.streak-card h2{
+
+    font-size:44px;
+
+    margin-bottom:10px;
+
+}
+
+.streak-card p{
+
+    font-size:18px;
+
+}
+
+/* =====================================================
+   ACHIEVEMENT BADGE
+===================================================== */
+
+.achievement-badge{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    gap:10px;
+
+    padding:12px 22px;
+
+    background:#DBEAFE;
+
+    color:#1D4ED8;
+
+    border-radius:50px;
+
+    font-weight:600;
+
+    margin-top:15px;
+
+}
+
+/* =====================================================
+   GLOW EFFECT
+===================================================== */
+
+@keyframes rewardGlow{
+
+    0%{
+
+        box-shadow:0 0 0 rgba(59,130,246,0);
+
+    }
+
+    50%{
+
+        box-shadow:0 0 30px rgba(59,130,246,.45);
+
+    }
+
+    100%{
+
+        box-shadow:0 0 0 rgba(59,130,246,0);
+
+    }
+
+}
+
+.summary-card:hover,
+
+.stat-card:hover,
+
+.badge-card:hover,
+
+.trophy-card:hover{
+
+    animation:rewardGlow 1.5s infinite;
+
+}
+
+/* =====================================================
+   ACTION BUTTONS
+===================================================== */
+
+.action-section{
+
+    margin:60px 0;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:20px;
+
+    flex-wrap:wrap;
+
+}
+
+.action-btn{
+
+    padding:16px 34px;
+
+    border:none;
+
+    border-radius:14px;
+
+    background:#2563EB;
+
+    color:#fff;
+
+    font-size:17px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+    box-shadow:0 10px 20px rgba(37,99,235,.25);
+
+}
+
+.action-btn:hover{
+
+    transform:translateY(-4px);
+
+}
+
+.action-btn.danger{
+
+    background:#EF4444;
+
+}
+
+.action-btn.danger:hover{
+
+    background:#DC2626;
+
+}
+
+/* =====================================================
+   CELEBRATION MODAL
+===================================================== */
+
+.celebration-modal{
+
+    position:fixed;
+
+    inset:0;
+
+    background:rgba(15,23,42,.75);
+
+    display:none;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:20px;
+
+    z-index:9999;
+
+}
+
+.celebration-modal.active{
+
+    display:flex;
+
+}
+
+.celebration-box{
+
+    width:100%;
+
+    max-width:520px;
+
+    background:#fff;
+
+    border-radius:24px;
+
+    padding:45px;
+
+    text-align:center;
+
+    animation:popup .45s ease;
+
+    box-shadow:0 20px 45px rgba(0,0,0,.25);
+
+}
+
+.celebration-icon{
+
+    font-size:90px;
+
+    margin-bottom:20px;
+
+}
+
+.celebration-box h2{
+
+    font-size:34px;
+
+    color:#2563EB;
+
+    margin-bottom:15px;
+
+}
+
+.celebration-box p{
+
+    font-size:18px;
+
+    color:#64748B;
+
+    line-height:1.7;
+
+    margin-bottom:30px;
+
+}
+
+#closeCelebration{
+
+    padding:15px 35px;
+
+    border:none;
+
+    border-radius:12px;
+
+    background:#22C55E;
+
+    color:#fff;
+
+    font-size:18px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+#closeCelebration:hover{
+
+    transform:scale(1.05);
+
+}
+
+/* =====================================================
+   POPUP ANIMATION
+===================================================== */
+
+@keyframes popup{
+
+    from{
+
+        opacity:0;
+
+        transform:scale(.7);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:scale(1);
+
+    }
+
+}
+
+/* =====================================================
+   CONFETTI CANVAS
+===================================================== */
+
+#confettiCanvas{
+
+    position:fixed;
+
+    inset:0;
+
+    width:100%;
+
+    height:100%;
+
+    pointer-events:none;
+
+    z-index:9998;
+
+}
+
+/* =====================================================
+   RESPONSIVE DESIGN
+===================================================== */
+
+@media(max-width:992px){
+
+    .page-header{
+
+        flex-direction:column;
+
+        gap:20px;
+
+        text-align:center;
+
+    }
+
+    .hero-card{
+
+        padding:40px 25px;
+
+    }
+
+    .hero-card h2{
+
+        font-size:34px;
+
+    }
+
+    .stats-grid{
+
+        grid-template-columns:repeat(2,1fr);
+
+    }
+
+    .summary-grid{
+
+        grid-template-columns:repeat(2,1fr);
+
+    }
+
+}
+
+@media(max-width:768px){
+
+    .rewards-page{
+
+        padding:20px;
+
+    }
+
+    .header-left{
+
+        flex-direction:column;
+
+    }
+
+    .section-title h2{
+
+        font-size:28px;
+
+    }
+
+    .hero-card h2{
+
+        font-size:28px;
+
+    }
+
+    .hero-card p{
+
+        font-size:16px;
+
+    }
+
+    .stats-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .summary-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .badge-grid{
+
+        grid-template-columns:repeat(auto-fit,minmax(140px,1fr));
+
+    }
+
+    .trophy-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .history-item{
+
+        flex-direction:column;
+
+        gap:15px;
+
+        align-items:flex-start;
+
+    }
+
+    .action-section{
+
+        flex-direction:column;
+
+    }
+
+    .action-btn{
+
+        width:100%;
+
+    }
+
+}
+
+@media(max-width:480px){
+
+    .hero-card{
+
+        padding:30px 20px;
+
+    }
+
+    .stat-card{
+
+        padding:25px;
+
+    }
+
+    .summary-card{
+
+        padding:22px;
+
+    }
+
+    .badge-card img{
+
+        width:70px;
+
+        height:70px;
+
+    }
+
+    .trophy-card img{
+
+        width:90px;
+
+        height:90px;
+
+    }
+
+}
+
+/* =====================================================
+   PRINT
+===================================================== */
+
+@media print{
+
+    .page-header,
+
+    .action-section,
+
+    #claimRewardBtn,
+
+    #refreshRewards{
+
+        display:none;
+
+    }
+
+    body{
+
+        background:#fff;
+
+    }
+
+    .stat-card,
+
+    .summary-card,
+
+    .badge-card,
+
+    .trophy-card{
+
+        box-shadow:none;
+
+        border:1px solid #ddd;
+
+    }
+
+}
+
+/* =====================================================
+   ACCESSIBILITY
+===================================================== */
+
+button:focus,
+
+a:focus,
+
+input:focus,
+
+select:focus{
+
+    outline:3px solid #FACC15;
+
+    outline-offset:3px;
+
+}
+
+/* =====================================================
+   UTILITIES
+===================================================== */
+
+.hidden{
+
+    display:none !important;
+
+}
+
+.text-center{
+
+    text-align:center;
+
+}
+
+.mt-20{
+
+    margin-top:20px;
+
+}
+
+.mb-20{
+
+    margin-bottom:20px;
+
+}
+
+.shadow{
+
+    box-shadow:0 10px 20px rgba(0,0,0,.1);
+
+}
+
+.rounded{
+
+    border-radius:20px;
+
+}

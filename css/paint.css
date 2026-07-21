@@ -1,0 +1,592 @@
+/* ===========================================================
+   PAINT STUDIO
+   Autism Learning System
+=========================================================== */
+
+:root{
+
+    --primary:#4F46E5;
+    --secondary:#06B6D4;
+    --success:#22C55E;
+    --warning:#F59E0B;
+    --danger:#EF4444;
+
+    --background:#F5F7FB;
+
+    --card:#FFFFFF;
+
+    --text:#1E293B;
+
+    --border:#E2E8F0;
+
+    --shadow:0 8px 25px rgba(0,0,0,.08);
+
+}
+
+/* ===============================
+BODY
+================================ */
+
+body{
+
+    margin:0;
+
+    font-family:
+    "Segoe UI",
+    sans-serif;
+
+    background:var(--background);
+
+    color:var(--text);
+
+}
+
+/* ===============================
+HEADER
+================================ */
+
+.header{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:15px 30px;
+
+    background:white;
+
+    box-shadow:var(--shadow);
+
+}
+
+.logo{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:20px;
+
+}
+
+.logo-icon{
+
+    width:70px;
+
+    height:70px;
+
+    border-radius:20px;
+
+    background:var(--primary);
+
+    color:white;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:35px;
+
+}
+
+.student-info{
+
+    display:flex;
+
+    gap:30px;
+
+    font-size:22px;
+
+    font-weight:bold;
+
+}
+
+/* ===============================
+LAYOUT
+================================ */
+
+.paint-layout{
+
+    display:grid;
+
+    grid-template-columns:
+
+        250px
+
+        1fr
+
+        280px;
+
+    gap:25px;
+
+    padding:25px;
+
+}
+
+/* ===============================
+LEFT PANEL
+================================ */
+
+.tool-panel{
+
+    background:white;
+
+    border-radius:20px;
+
+    padding:20px;
+
+    box-shadow:var(--shadow);
+
+}
+
+.tool-panel h3{
+
+    margin-top:0;
+
+}
+
+.tool{
+
+    width:100%;
+
+    padding:16px;
+
+    margin-bottom:12px;
+
+    border:none;
+
+    border-radius:15px;
+
+    background:#EDF2FF;
+
+    cursor:pointer;
+
+    font-size:17px;
+
+    transition:.3s;
+
+}
+
+.tool:hover{
+
+    background:#DDE8FF;
+
+    transform:translateY(-2px);
+
+}
+
+.tool.active{
+
+    background:var(--primary);
+
+    color:white;
+
+}
+
+/* ===============================
+CENTER
+================================ */
+
+.canvas-section{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:20px;
+
+}
+
+.lesson-bar{
+
+    background:white;
+
+    border-radius:20px;
+
+    padding:20px;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    box-shadow:var(--shadow);
+
+}
+
+.progress{
+
+    width:220px;
+
+    height:18px;
+
+    background:#E2E8F0;
+
+    border-radius:50px;
+
+    overflow:hidden;
+
+}
+
+.progress span{
+
+    display:block;
+
+    height:100%;
+
+    width:0;
+
+    background:linear-gradient(
+        90deg,
+        #22C55E,
+        #06B6D4
+    );
+
+}
+
+.canvas-wrapper{
+
+    background:white;
+
+    border-radius:20px;
+
+    padding:20px;
+
+    box-shadow:var(--shadow);
+
+}
+
+#paintCanvas{
+
+    display:block;
+
+    width:100%;
+
+    height:650px;
+
+    background:#FAFAFA;
+
+    border:3px solid #E5E7EB;
+
+    border-radius:20px;
+
+}
+
+/* ===============================
+RIGHT PANEL
+================================ */
+
+.properties-panel{
+
+    background:white;
+
+    border-radius:20px;
+
+    padding:20px;
+
+    box-shadow:var(--shadow);
+
+}
+
+.color-grid{
+
+    display:grid;
+
+    grid-template-columns:
+
+    repeat(5,1fr);
+
+    gap:12px;
+
+    margin-bottom:25px;
+
+}
+
+.color{
+
+    width:42px;
+
+    height:42px;
+
+    border-radius:50%;
+
+    cursor:pointer;
+
+    transition:.25s;
+
+}
+
+.color:hover{
+
+    transform:scale(1.15);
+
+}
+
+.color.selected{
+
+    border:4px solid black;
+
+}
+
+#brushSize{
+
+    width:100%;
+
+}
+
+#taskList{
+
+    margin-top:20px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:12px;
+
+}
+
+.task{
+
+    background:#F8FAFC;
+
+    padding:12px;
+
+    border-radius:10px;
+
+}
+
+.task.done{
+
+    background:#DCFCE7;
+
+}
+
+/* ===============================
+FOOTER
+================================ */
+
+.paint-footer{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:20px;
+
+    padding:25px;
+
+}
+
+.paint-footer button{
+
+    border:none;
+
+    background:var(--primary);
+
+    color:white;
+
+    padding:15px 30px;
+
+    border-radius:15px;
+
+    cursor:pointer;
+
+    font-size:17px;
+
+    transition:.3s;
+
+}
+
+.paint-footer button:hover{
+
+    transform:translateY(-2px);
+
+}
+
+/* ===============================
+REWARD
+================================ */
+
+.reward-modal{
+
+    position:fixed;
+
+    inset:0;
+
+    background:rgba(0,0,0,.4);
+
+    display:none;
+
+    justify-content:center;
+
+    align-items:center;
+
+    z-index:999;
+
+}
+
+.reward-card{
+
+    width:420px;
+
+    background:white;
+
+    padding:40px;
+
+    border-radius:25px;
+
+    text-align:center;
+
+    animation:popup .4s;
+
+}
+
+.reward-card h1{
+
+    color:#F59E0B;
+
+}
+
+.reward-card button{
+
+    margin-top:25px;
+
+    padding:15px 30px;
+
+    border:none;
+
+    border-radius:15px;
+
+    background:var(--success);
+
+    color:white;
+
+    cursor:pointer;
+
+}
+
+@keyframes popup{
+
+    from{
+
+        transform:scale(.5);
+
+        opacity:0;
+
+    }
+
+    to{
+
+        transform:scale(1);
+
+        opacity:1;
+
+    }
+
+}
+
+/* ===============================
+RESPONSIVE
+================================ */
+
+@media(max-width:1200px){
+
+.paint-layout{
+
+grid-template-columns:220px 1fr;
+
+}
+
+.properties-panel{
+
+grid-column:1/3;
+
+}
+
+}
+
+@media(max-width:900px){
+
+.paint-layout{
+
+grid-template-columns:1fr;
+
+}
+
+.tool-panel{
+
+display:grid;
+
+grid-template-columns:repeat(3,1fr);
+
+gap:10px;
+
+}
+
+.tool{
+
+margin:0;
+
+}
+
+.lesson-bar{
+
+flex-direction:column;
+
+gap:20px;
+
+}
+
+.student-info{
+
+display:none;
+
+}
+
+.paint-footer{
+
+flex-wrap:wrap;
+
+}
+
+}
+
+@media(max-width:600px){
+
+.tool-panel{
+
+grid-template-columns:repeat(2,1fr);
+
+}
+
+.color-grid{
+
+grid-template-columns:repeat(4,1fr);
+
+}
+
+#paintCanvas{
+
+height:450px;
+
+}
+
+.logo h1{
+
+font-size:22px;
+
+}
+
+.logo p{
+
+font-size:14px;
+
+}
+
+}

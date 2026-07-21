@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Listening Learning | Autism Learning Hub</title>
+
+    <!-- CSS -->
+
+    <link rel="stylesheet" href="../css/reset.css">
+
+    <link rel="stylesheet" href="../css/variables.css">
+
+    <link rel="stylesheet" href="../css/style.css">
+
+    <link rel="stylesheet" href="../css/listening.css">
+
+    <link rel="stylesheet" href="../css/responsive.css">
+
+    <!-- Icons -->
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="listening-page">
+
+    <!-- Header -->
+
+    <header class="page-header">
+
+        <div>
+
+            <h1>
+
+                <i class="fa-solid fa-headphones"></i>
+
+                Listening Learning
+
+            </h1>
+
+            <p>
+
+                Listen • Learn • Repeat • Earn Stars
+
+            </p>
+
+        </div>
+
+        <a href="../dashboard.html"
+           class="back-btn">
+
+            <i class="fa-solid fa-arrow-left"></i>
+
+            Dashboard
+
+        </a>
+
+    </header>
+
+    <!-- Progress -->
+
+    <section class="progress-section">
+
+        <div class="progress-card">
+
+            ⭐ Stars
+
+            <h2 id="starCount">
+
+                0
+
+            </h2>
+
+        </div>
+
+        <div class="progress-card">
+
+            🏆 Level
+
+            <h2 id="currentLevel">
+
+                1
+
+            </h2>
+
+        </div>
+
+        <div class="progress-card">
+
+            ✅ Completed
+
+            <h2 id="completedActivities">
+
+                0 / 20
+
+            </h2>
+
+        </div>
+
+    </section>
+
+    <!-- Activity Menu -->
+
+    <section class="activity-menu">
+
+        <h2>
+
+            Choose Activity
+
+        </h2>
+
+        <div class="activity-grid">
+
+            <button data-level="1">🔤 Alphabet</button>
+
+            <button data-level="2">🔢 Numbers</button>
+
+            <button data-level="3">🎨 Colors</button>
+
+            <button data-level="4">🔺 Shapes</button>
+
+            <button data-level="5">🐶 Animals</button>
+
+            <button data-level="6">🍎 Fruits</button>
+
+            <button data-level="7">🥕 Vegetables</button>
+
+            <button data-level="8">👂 Body Parts</button>
+
+            <button data-level="9">😊 Emotions</button>
+
+            <button data-level="10">💻 Computer</button>
+
+            <button data-level="11">⌨ Keyboard</button>
+
+            <button data-level="12">🖱 Mouse</button>
+
+            <button data-level="13">🎵 Nursery Rhymes</button>
+
+            <button data-level="14">🎹 Piano</button>
+
+            <button data-level="15">🎯 Guess the Sound</button>
+
+            <button data-level="16">🎙 Repeat After Me</button>
+
+            <button data-level="17">👆 Listen & Tap</button>
+
+            <button data-level="18">🧩 Listen & Arrange</button>
+
+            <button data-level="19">🌟 Daily Challenge</button>
+
+            <button data-level="20">🎉 Free Exploration</button>
+
+        </div>
+
+    </section>
+
+    <!-- Main Learning Area -->
+
+    <main id="activityArea">
+
+        <div class="welcome-card">
+
+            <img
+                src="../assets/images/listening.png"
+                alt="Listening">
+
+            <h2>
+
+                Welcome to Listening Learning
+
+            </h2>
+
+            <p>
+
+                Select any activity above to begin learning with sounds, music, voice instructions, and fun games.
+
+            </p>
+
+            <button id="startListening">
+
+                ▶ Start Learning
+
+            </button>
+
+        </div>
+
+    </main>
+
+    <!-- Audio Controls -->
+
+    <section class="audio-controls">
+
+        <button id="previousBtn">
+
+            <i class="fa-solid fa-backward"></i>
+
+        </button>
+
+        <button id="playBtn">
+
+            <i class="fa-solid fa-play"></i>
+
+        </button>
+
+        <button id="pauseBtn">
+
+            <i class="fa-solid fa-pause"></i>
+
+        </button>
+
+        <button id="nextBtn">
+
+            <i class="fa-solid fa-forward"></i>
+
+        </button>
+
+        <button id="repeatBtn">
+
+            <i class="fa-solid fa-rotate-right"></i>
+
+        </button>
+
+    </section>
+
+    <!-- Reward Panel -->
+
+    <aside class="reward-panel">
+
+        <div>
+
+            ⭐ Today's Stars
+
+            <span id="todayStars">
+
+                0
+
+            </span>
+
+        </div>
+
+        <div>
+
+            🏅 Badges
+
+            <span id="badgeCount">
+
+                0
+
+            </span>
+
+        </div>
+
+        <div>
+
+            🎯 Accuracy
+
+            <span id="accuracy">
+
+                100%
+
+            </span>
+
+        </div>
+
+    </aside>
+
+</div>
+
+<!-- JavaScript -->
+
+<script src="../js/listening/soundDatabase.js"></script>
+
+<script src="../js/listening/playlist.js"></script>
+
+<script src="../js/listening/audioEngine.js"></script>
+
+<script src="../js/listening/listening.js"></script>
+
+</body>
+
+</html>

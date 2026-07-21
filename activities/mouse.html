@@ -1,28 +1,76 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mouse Practice</title>
 
-    <link rel="stylesheet" href="../css/reset.css">
-    <link rel="stylesheet" href="../css/variables.css">
-    <link rel="stylesheet" href="../css/style.css">
-    <link rel="stylesheet" href="../css/mouse.css">
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Mouse Practice | Autism Learning System</title>
+
+    <link rel="stylesheet"
+          href="../css/mouse.css">
+
+    <link rel="stylesheet"
+          href="../css/common.css">
+
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap"
+          rel="stylesheet">
+
 </head>
+
 <body>
 
-<header class="header">
+<!-- =====================================================
+     LOADING SCREEN
+====================================================== -->
 
-    <div class="logo">
+<div id="loadingScreen">
 
-        <div class="logo-icon">🖱️</div>
+    <div class="loader"></div>
 
-        <div>
+    <h2>Loading Mouse Practice...</h2>
 
-            <h1>Mouse Practice</h1>
+</div>
 
-            <p>Click the moving circle</p>
+<!-- =====================================================
+     TOP HEADER
+====================================================== -->
+
+<header class="topHeader">
+
+    <div class="logoArea">
+
+        <h1>🖱 Mouse Practice</h1>
+
+        <p>Autism Learning System</p>
+
+    </div>
+
+    <div class="studentArea">
+
+        <div class="studentCard">
+
+            <span>⭐</span>
+
+            <span id="studentStars">0</span>
+
+        </div>
+
+        <div class="studentCard">
+
+            <span>🏆</span>
+
+            <span id="studentLevel">1</span>
 
         </div>
 
@@ -30,85 +78,112 @@
 
 </header>
 
-<main class="mouse-container">
+<!-- =====================================================
+     MAIN LAYOUT
+====================================================== -->
 
-<div class="game-header">
+<div class="layout">
 
-<h2>Mouse Training</h2>
+<!-- =====================================================
+     LEFT SIDEBAR
+====================================================== -->
 
-<p id="instruction">
+<aside class="leftPanel">
 
-Click the blue circle.
+    <h2>Lessons</h2>
+
+    <ul id="lessonList">
+
+        <li data-level="1">⭐ Cursor Movement</li>
+
+        <li data-level="2">⭐ Single Click</li>
+
+        <li data-level="3">⭐ Double Click</li>
+
+        <li data-level="4">⭐ Right Click</li>
+
+        <li data-level="5">⭐ Drag & Drop</li>
+
+        <li data-level="6">⭐ Follow Path</li>
+
+        <li data-level="7">⭐ Maze</li>
+
+        <li data-level="8">⭐ Target Practice</li>
+
+        <li data-level="9">⭐ Desktop Simulation</li>
+
+        <li data-level="10">⭐ Final Assessment</li>
+
+    </ul>
+
+</aside>
+
+<!-- =====================================================
+     CENTER AREA
+====================================================== -->
+
+<main class="workspace">
+
+<div class="lessonHeader">
+
+<h2 id="lessonTitle">
+
+Level 1 : Cursor Movement
+
+</h2>
+
+<p id="lessonInstruction">
+
+Move your mouse to the glowing star.
 
 </p>
 
 </div>
 
-<div class="score-panel">
+<!-- Progress -->
 
-<div>
+<div class="progressContainer">
 
-<h3>Score</h3>
-
-<h2 id="score">0</h2>
+<div id="lessonProgress"></div>
 
 </div>
 
-<div>
+<!-- Activity Area -->
 
-<h3>Stars</h3>
+<div id="activityArea">
 
-<h2 id="stars">0 ⭐</h2>
+<div id="gameCanvas">
 
-</div>
+<div id="targetObject"
+     class="target star">
 
-<div>
-
-<h3>Level</h3>
-
-<h2 id="level">1</h2>
-
-</div>
-
-<div>
-
-<h3>Time</h3>
-
-<h2 id="timer">60</h2>
+⭐
 
 </div>
 
 </div>
 
-<div id="gameArea">
-
-    <div id="target"></div>
-
-    <div id="balloonContainer"></div>
-
-    <div id="dragContainer">
-        <div id="dropArea"></div>
-        <div id="shapeArea"></div>
-    </div>
-
-    <div id="colorContainer">
-        <div id="colorTargets"></div>
-        <div id="colorObjects"></div>
-    </div>
-
 </div>
+
+<!-- Bottom Controls -->
 
 <div class="controls">
 
-<button id="nextLevel" class="btn primary">
+<button id="startBtn">
 
-Next Level
+▶ Start
 
 </button>
 
-<button onclick="location.href='../dashboard.html'" class="btn secondary">
+<button id="resetBtn">
 
-Back
+🔄 Reset
+
+</button>
+
+<button id="nextBtn">
+
+➡ Next
 
 </button>
 
@@ -116,7 +191,142 @@ Back
 
 </main>
 
-<script src="../js/mouse.js"></script>
+<!-- =====================================================
+     RIGHT SIDEBAR
+====================================================== -->
+
+<aside class="rightPanel">
+
+<h2>Today's Goal</h2>
+
+<div class="goalCard">
+
+<p>
+
+Move to the target
+
+5 times.
+
+</p>
+
+</div>
+
+<h2>Achievements</h2>
+
+<div id="badgeContainer">
+
+<div class="badge">
+
+🖱 Beginner
+
+</div>
+
+</div>
+
+<h2>Teacher Helper</h2>
+
+<div class="teacherCard">
+
+<p>
+
+Accuracy
+
+</p>
+
+<div class="miniBar">
+
+<div id="accuracyBar"></div>
+
+</div>
+
+<p>
+
+Speed
+
+</p>
+
+<div class="miniBar">
+
+<div id="speedBar"></div>
+
+</div>
+
+</div>
+
+</aside>
+
+</div>
+
+<!-- =====================================================
+     REWARD MODAL
+====================================================== -->
+
+<div id="rewardModal">
+
+<div class="rewardBox">
+
+<h2 id="rewardTitle">
+
+Great Job!
+
+</h2>
+
+<p id="rewardText">
+
++5 Stars
+
+</p>
+
+<button id="continueBtn">
+
+Continue
+
+</button>
+
+</div>
+
+</div>
+
+<!-- =====================================================
+     TOAST
+====================================================== -->
+
+<div id="toast"></div>
+
+<!-- =====================================================
+     AUDIO
+====================================================== -->
+
+<audio id="correctSound"
+       preload="auto">
+
+<source src="../../assets/sounds/correct.mp3">
+
+</audio>
+
+<audio id="clickSound"
+       preload="auto">
+
+<source src="../../assets/sounds/click.mp3">
+
+</audio>
+
+<!-- =====================================================
+     JAVASCRIPT
+====================================================== -->
+
+<script src="../js/mouse/config.js"></script>
+<script src="../js/mouse/storage.js"></script>
+<script src="../js/mouse/rewardManager.js"></script>
+<script src="../js/mouse/ui.js"></script>
+<script src="../js/mouse/cursorEngine.js"></script>
+<script src="../js/mouse/clickEngine.js"></script>
+<script src="../js/mouse/dragDrop.js"></script>
+<script src="../js/mouse/lessonManager.js"></script>
+<script src="../js/mouse/assessment.js"></script>
+<script src="../js/mouse/mouse.js"></script>
+
 
 </body>
+
 </html>

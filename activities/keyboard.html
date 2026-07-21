@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Keyboard Learning | Autism Learning System</title>
+
+    <link rel="stylesheet"
+          href="../css/keyboard.css">
+
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+          rel="stylesheet">
+
+</head>
+
+<body>
+
+<!-- =========================================
+Loading Screen
+========================================= -->
+
+<div id="loadingScreen">
+
+    <div class="loader"></div>
+
+    <h2 class="loading-text">
+
+        Loading Keyboard Module...
+
+    </h2>
+
+</div>
+
+<!-- =========================================
+Toast
+========================================= -->
+
+<div id="toast"
+     class="toast">
+
+</div>
+
+<!-- =========================================
+Achievement Modal
+========================================= -->
+
+<div id="modal"
+     class="modal">
+
+    <div class="modal-content">
+
+        <div class="modal-header">
+
+            <h2 class="modal-title">
+
+                Achievement
+
+            </h2>
+
+            <button onclick="closeModal()">
+
+                ✕
+
+            </button>
+
+        </div>
+
+        <div class="modal-body">
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- =========================================
+Main Layout
+========================================= -->
+
+<div class="container">
+
+<!-- ==========================
+Sidebar
+========================== -->
+
+<aside id="sidebar">
+
+<div class="logo">
+
+⌨️
+
+<h2>
+
+Keyboard Learning
+
+</h2>
+
+</div>
+
+<ul id="lessonList">
+
+<li data-level="1">Know Keyboard</li>
+
+<li data-level="2">Find Keys</li>
+
+<li data-level="3">Numbers</li>
+
+<li data-level="4">Special Keys</li>
+
+<li data-level="5">Arrow Keys</li>
+
+<li data-level="6">Letters</li>
+
+<li data-level="7">Words</li>
+
+<li data-level="8">Sentences</li>
+
+<li data-level="9">Typing Game</li>
+
+<li data-level="10">Assessment</li>
+
+</ul>
+
+</aside>
+
+<!-- ==========================
+Main
+========================== -->
+
+<main class="main-content">
+
+<!-- Top Bar -->
+
+<header class="topbar">
+
+<button onclick="toggleSidebar()">
+
+☰
+
+</button>
+
+<div class="student-info">
+
+<div>
+
+👦
+
+<span id="studentName">
+
+Student
+
+</span>
+
+</div>
+
+<div>
+
+⭐
+
+<span id="studentStars">
+
+0
+
+</span>
+
+</div>
+
+<div>
+
+🏆
+
+<span id="studentLevel">
+
+1
+
+</span>
+
+</div>
+
+</div>
+
+</header>
+
+<!-- Lesson -->
+
+<section class="lesson-header">
+
+<h1 id="lessonTitle">
+
+Keyboard Learning
+
+</h1>
+
+<p id="lessonInstruction">
+
+Welcome to Keyboard Learning.
+
+</p>
+
+</section>
+
+<!-- Progress -->
+
+<section class="progress-section">
+
+<div class="progress-track">
+
+<div id="progressBar">
+
+</div>
+
+</div>
+
+<p id="progressText">
+
+0%
+
+</p>
+
+</section>
+
+<!-- =====================================
+Learning Area
+===================================== -->
+
+<section
+id="learningArea">
+
+<!-- Virtual Keyboard -->
+
+<div id="keyboardContainer">
+
+</div>
+
+<!-- Activity Area -->
+
+<div id="activityArea">
+
+</div>
+
+<!-- Hint -->
+
+<div id="hintBox">
+
+Press the highlighted key.
+
+</div>
+
+</section>
+
+<div id="typingStats" class="typing-stats"></div>
+
+<!-- =====================================
+Control Buttons
+===================================== -->
+
+<section class="controls">
+
+<button id="startBtn">
+
+▶ Start
+
+</button>
+
+<button id="repeatBtn">
+
+🔊 Repeat
+
+</button>
+
+<button id="nextBtn">
+
+➡ Next
+
+</button>
+
+<button id="resetBtn">
+
+🔄 Reset
+
+</button>
+
+</section>
+
+<!-- =====================================
+Score Card
+===================================== -->
+
+<section class="dashboard">
+
+<div class="card">
+
+<h3>
+
+Score
+
+</h3>
+
+<p id="scoreValue">
+
+0
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>
+
+Accuracy
+
+</h3>
+
+<p id="accuracyValue">
+
+100%
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>
+
+Keys
+
+</h3>
+
+<p id="keysLearned">
+
+0
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>
+
+Badges
+
+</h3>
+
+<p id="badgeCount">
+
+0
+
+</p>
+
+</div>
+
+</section>
+
+<!-- Badge Area -->
+
+<section id="badgeContainer">
+
+</section>
+
+</main>
+
+</div>
+
+<!-- ==========================================
+Audio
+========================================== -->
+
+<audio id="correctSound"
+src="assets/sounds/correct.mp3">
+
+</audio>
+
+<audio id="wrongSound"
+src="assets/sounds/wrong.mp3">
+
+</audio>
+
+<audio id="starSound"
+src="assets/sounds/star.mp3">
+
+</audio>
+
+<!-- ==========================================
+Scripts
+========================================== -->
+
+<script src="../js/keyboard/config.js"></script>
+
+<script src="../js/keyboard/storage.js"></script>
+
+<script src="../js/keyboard/rewardManager.js"></script>
+
+<script src="../js/keyboard/ui.js"></script>
+
+<script src="../js/keyboard/lessonManager.js"></script>
+
+<script src="../js/keyboard/keyEngine.js"></script>
+
+<script src="../js/keyboard/typingEngine.js"></script>
+
+<script src="../js/keyboard/shortcutEngine.js"></script>
+
+<script src="../js/keyboard/gameEngine.js"></script>
+
+<script src="../js/keyboard/assessment.js"></script>
+
+<script src="../js/keyboard/keyboard.js"></script>
+
+</body>
+
+</html>

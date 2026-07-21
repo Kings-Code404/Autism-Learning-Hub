@@ -58,6 +58,35 @@ alert(activity + " module is under development.");
 
 });
 
+ card.querySelector("button").addEventListener("click",()=>{
+
+if(activity==="Paint"){
+
+window.location.href="activities/paint.html";
+
+return;
+
+}
+
+alert(activity + " module is under development.");
+
+});
+
+
+card.querySelector("button").addEventListener("click",()=>{
+
+if(activity==="Typing Name"){
+
+window.location.href="activities/keyboard.html";
+
+return;
+
+}
+
+alert(activity + " module is under development.");
+
+});
+
     activityList.appendChild(card);
 
 });

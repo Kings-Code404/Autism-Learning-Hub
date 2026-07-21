@@ -1,0 +1,597 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Rewards | Autism Learning Hub</title>
+
+    <link rel="stylesheet"
+          href="../css/reset.css">
+
+    <link rel="stylesheet"
+          href="../css/variables.css">
+
+    <link rel="stylesheet"
+          href="../css/style.css">
+
+    <link rel="stylesheet"
+          href="../css/responsive.css">
+
+    <link rel="stylesheet"
+          href="../css/rewards.css">
+
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+          rel="stylesheet">
+
+</head>
+
+<body>
+
+<header class="page-header">
+
+    <div class="header-left">
+
+        <a href="../dashboard.html"
+           class="back-btn">
+
+            ← Dashboard
+
+        </a>
+
+        <h1>
+
+            🏆 Rewards Center
+
+        </h1>
+
+    </div>
+
+    <div class="header-right">
+
+        <button id="refreshRewards">
+
+            🔄 Refresh
+
+        </button>
+
+    </div>
+
+</header>
+
+<main class="rewards-page">
+
+    <!-- Hero -->
+
+    <section class="reward-hero">
+
+        <div class="hero-card">
+
+            <h2>
+
+                Congratulations!
+
+            </h2>
+
+            <p>
+
+                Keep learning, earn stars, unlock badges,
+                collect trophies and complete daily challenges.
+
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- Statistics -->
+
+    <section class="stats-grid">
+
+        <div class="stat-card">
+
+            <span class="stat-icon">
+                ⭐
+            </span>
+
+            <h3>Total Stars</h3>
+
+            <h2 id="totalStars">
+
+                0
+
+            </h2>
+
+        </div>
+
+        <div class="stat-card">
+
+            <span class="stat-icon">
+                🏅
+            </span>
+
+            <h3>Badges</h3>
+
+            <h2 id="badgeCount">
+
+                0
+
+            </h2>
+
+        </div>
+
+        <div class="stat-card">
+
+            <span class="stat-icon">
+                🏆
+            </span>
+
+            <h3>Trophies</h3>
+
+            <h2 id="trophyCount">
+
+                0
+
+            </h2>
+
+        </div>
+
+        <div class="stat-card">
+
+            <span class="stat-icon">
+                🔥
+            </span>
+
+            <h3>Current Streak</h3>
+
+            <h2 id="currentStreak">
+
+                0 Days
+
+            </h2>
+
+        </div>
+
+    </section>
+
+    <!-- Daily Reward -->
+
+    <section class="daily-reward">
+
+        <div class="section-title">
+
+            <h2>
+
+                🎁 Daily Reward
+
+            </h2>
+
+        </div>
+
+        <div class="daily-card">
+
+            <h3 id="dailyRewardTitle">
+
+                Today's Reward
+
+            </h3>
+
+            <p id="dailyRewardText">
+
+                Claim your reward and continue learning.
+
+            </p>
+
+            <button id="claimRewardBtn">
+
+                Claim Reward
+
+            </button>
+
+        </div>
+
+    </section>
+        <!-- ==========================
+         Badge Collection
+    =========================== -->
+
+    <section class="badge-section">
+
+        <div class="section-title">
+
+            <h2>
+
+                🏅 Badge Collection
+
+            </h2>
+
+            <p>
+
+                Unlock badges by completing activities.
+
+            </p>
+
+        </div>
+
+        <div id="badgeGrid"
+             class="badge-grid">
+
+        </div>
+
+    </section>
+
+    <!-- ==========================
+         Trophy Gallery
+    =========================== -->
+
+    <section class="trophy-section">
+
+        <div class="section-title">
+
+            <h2>
+
+                🏆 Trophy Gallery
+
+            </h2>
+
+            <p>
+
+                Your special achievements.
+
+            </p>
+
+        </div>
+
+        <div id="trophyGrid"
+             class="trophy-grid">
+
+        </div>
+
+    </section>
+
+    <!-- ==========================
+         Achievement Progress
+    =========================== -->
+
+    <section class="achievement-section">
+
+        <div class="section-title">
+
+            <h2>
+
+                📈 Achievement Progress
+
+            </h2>
+
+        </div>
+
+        <div class="achievement-list">
+
+            <div class="achievement-item">
+
+                <div class="achievement-header">
+
+                    <span>
+
+                        Mouse Activities
+
+                    </span>
+
+                    <span id="mouseProgressText">
+
+                        0%
+
+                    </span>
+
+                </div>
+
+                <div class="progress-bar">
+
+                    <div id="mouseProgress"
+                         class="progress-fill">
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="achievement-item">
+
+                <div class="achievement-header">
+
+                    <span>
+
+                        Paint Activities
+
+                    </span>
+
+                    <span id="paintProgressText">
+
+                        0%
+
+                    </span>
+
+                </div>
+
+                <div class="progress-bar">
+
+                    <div id="paintProgress"
+                         class="progress-fill">
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="achievement-item">
+
+                <div class="achievement-header">
+
+                    <span>
+
+                        Keyboard Activities
+
+                    </span>
+
+                    <span id="keyboardProgressText">
+
+                        0%
+
+                    </span>
+
+                </div>
+
+                <div class="progress-bar">
+
+                    <div id="keyboardProgress"
+                         class="progress-fill">
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="achievement-item">
+
+                <div class="achievement-header">
+
+                    <span>
+
+                        Listening Activities
+
+                    </span>
+
+                    <span id="listeningProgressText">
+
+                        0%
+
+                    </span>
+
+                </div>
+
+                <div class="progress-bar">
+
+                    <div id="listeningProgress"
+                         class="progress-fill">
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ==========================
+         Reward History
+    =========================== -->
+
+    <section class="history-section">
+
+        <div class="section-title">
+
+            <h2>
+
+                📜 Reward History
+
+            </h2>
+
+        </div>
+
+        <div id="rewardHistory"
+             class="history-list">
+
+        </div>
+
+    </section>
+        <!-- ==========================
+         Reward Summary
+    =========================== -->
+
+    <section class="summary-section">
+
+        <div class="section-title">
+
+            <h2>
+
+                📊 Reward Summary
+
+            </h2>
+
+        </div>
+
+        <div class="summary-grid">
+
+            <div class="summary-card">
+
+                <h3>
+
+                    Activities Completed
+
+                </h3>
+
+                <h2 id="activitiesCompleted">
+
+                    0
+
+                </h2>
+
+            </div>
+
+            <div class="summary-card">
+
+                <h3>
+
+                    Total Rewards
+
+                </h3>
+
+                <h2 id="totalRewards">
+
+                    0
+
+                </h2>
+
+            </div>
+
+            <div class="summary-card">
+
+                <h3>
+
+                    Achievement Level
+
+                </h3>
+
+                <h2 id="achievementLevel">
+
+                    Beginner
+
+                </h2>
+
+            </div>
+
+            <div class="summary-card">
+
+                <h3>
+
+                    Completion
+
+                </h3>
+
+                <h2 id="completionPercent">
+
+                    0%
+
+                </h2>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ==========================
+         Action Buttons
+    =========================== -->
+
+    <section class="action-section">
+
+        <button id="printRewards"
+                class="action-btn">
+
+            🖨 Print Report
+
+        </button>
+
+        <button id="exportRewards"
+                class="action-btn">
+
+            📤 Export Progress
+
+        </button>
+
+        <button id="resetRewards"
+                class="action-btn danger">
+
+            🗑 Reset Rewards
+
+        </button>
+
+    </section>
+
+</main>
+
+<!-- ==========================
+     Celebration Modal
+=========================== -->
+
+<div id="celebrationModal"
+     class="celebration-modal">
+
+    <div class="celebration-box">
+
+        <div class="celebration-icon">
+
+            🎉
+
+        </div>
+
+        <h2 id="celebrationTitle">
+
+            Congratulations!
+
+        </h2>
+
+        <p id="celebrationMessage">
+
+            You unlocked a new reward.
+
+        </p>
+
+        <button id="closeCelebration">
+
+            Continue Learning
+
+        </button>
+
+    </div>
+
+</div>
+
+<!-- ==========================
+     JavaScript Files
+=========================== -->
+
+<script src="../js/rewards/rewardStorage.js"></script>
+
+<script src="../js/rewards/starManager.js"></script>
+
+<script src="../js/rewards/badgeManager.js"></script>
+
+<script src="../js/rewards/trophyManager.js"></script>
+
+<script src="../js/rewards/dailyReward.js"></script>
+
+<script src="../js/rewards/confetti.js"></script>
+
+<script src="../js/rewards/rewards.js"></script>
+
+</body>
+
+</html>

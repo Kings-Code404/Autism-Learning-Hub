@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>Paint Studio | Autism Learning System</title>
+
+    <link rel="stylesheet" href="../css/reset.css">
+    <link rel="stylesheet" href="../css/variables.css">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/paint.css">
+
+</head>
+
+<body>
+
+<header class="header">
+
+    <div class="logo">
+
+        <div class="logo-icon">
+            🎨
+        </div>
+
+        <div>
+
+            <h1>Paint Studio</h1>
+
+            <p>
+                Learn • Draw • Create • Explore
+            </p>
+
+        </div>
+
+    </div>
+
+    <div class="student-info">
+
+        <div>
+
+            ⭐
+            <span id="studentStars">0</span>
+
+        </div>
+
+        <div>
+
+            ❤️
+            <span id="studentLevel">1</span>
+
+        </div>
+
+    </div>
+
+</header>
+
+<main class="paint-layout">
+
+    <!-- Left Sidebar -->
+
+    <aside class="tool-panel">
+
+        <h3>Tools</h3>
+
+        <button class="tool active" data-tool="brush">
+
+            🖌 Brush
+
+        </button>
+
+        <button class="tool" data-tool="eraser">
+
+            🧽 Eraser
+
+        </button>
+
+        <button class="tool" data-tool="fill">
+
+            🪣 Fill
+
+        </button>
+
+        <button class="tool" data-tool="line">
+
+            📏 Line
+
+        </button>
+
+        <button class="tool" data-tool="circle">
+
+            ⭘ Circle
+
+        </button>
+
+        <button class="tool" data-tool="square">
+
+            ◻ Square
+
+        </button>
+
+        <button class="tool" data-tool="triangle">
+
+            △ Triangle
+
+        </button>
+
+        <button class="tool" data-tool="star">
+
+            ⭐ Star
+
+        </button>
+
+        <button class="tool" data-tool="heart">
+
+            ❤️ Heart
+
+        </button>
+
+        <button class="tool" data-tool="pentagon">
+
+            ⬟ Pentagon
+
+        </button>
+
+        <button class="tool" data-tool="hexagon">
+
+            ⬢ Hexagon
+
+        </button>
+
+        <button class="tool" data-tool="oval">
+
+            ⬭ Oval
+
+        </button>
+
+        <button class="tool" data-tool="diamond">
+
+            ◆ Diamond
+
+        </button>
+
+        <button class="tool" data-tool="cloud">
+
+            ☁ Cloud
+
+        </button>
+
+    </aside>
+
+    <!-- Center -->
+
+    <section class="canvas-section">
+
+        <div class="lesson-bar">
+
+            <div>
+
+                <h2 id="lessonTitle">
+
+                    Lesson 1
+
+                </h2>
+
+                <p id="lessonInstruction">
+
+                    Erase the Blue Circle
+
+                </p>
+
+            </div>
+
+            <div>
+
+                Progress
+
+                <div class="progress">
+
+                    <span id="lessonProgress"></span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="canvas-wrapper">
+
+            <canvas id="paintCanvas">
+
+            </canvas>
+
+        </div>
+
+    </section>
+
+    <!-- Right Sidebar -->
+
+    <aside class="properties-panel">
+
+        <h3>Colors</h3>
+
+        <div class="color-grid">
+
+            <div class="color selected"
+                data-color="#EF4444"
+                style="background:#EF4444"></div>
+
+            <div class="color"
+                data-color="#F97316"
+                style="background:#F97316"></div>
+
+            <div class="color"
+                data-color="#FACC15"
+                style="background:#FACC15"></div>
+
+            <div class="color"
+                data-color="#22C55E"
+                style="background:#22C55E"></div>
+
+            <div class="color"
+                data-color="#06B6D4"
+                style="background:#06B6D4"></div>
+
+            <div class="color"
+                data-color="#3B82F6"
+                style="background:#3B82F6"></div>
+
+            <div class="color"
+                data-color="#8B5CF6"
+                style="background:#8B5CF6"></div>
+
+            <div class="color"
+                data-color="#EC4899"
+                style="background:#EC4899"></div>
+
+            <div class="color"
+                data-color="#FFFFFF"
+                style="background:#FFFFFF;border:2px solid #ccc"></div>
+
+            <div class="color"
+                data-color="#000000"
+                style="background:#000000"></div>
+
+        </div>
+
+        <h3>
+
+            Brush Size
+
+        </h3>
+
+        <input
+
+            type="range"
+
+            id="brushSize"
+
+            min="5"
+
+            max="60"
+
+            value="20">
+
+        <p>
+
+            <span id="brushValue">
+
+                20
+
+            </span>
+
+            px
+
+        </p>
+
+        <h3>
+
+            Lesson Progress
+
+        </h3>
+
+        <div id="taskList">
+
+        </div>
+
+    </aside>
+
+</main>
+
+<footer class="paint-footer">
+
+    <button id="previousLesson">
+
+        ◀ Previous
+
+    </button>
+
+    <button id="clearCanvas">
+
+        🗑 Clear
+
+    </button>
+
+    <button id="saveDrawing">
+
+        💾 Save
+
+    </button>
+
+    <button id="nextLesson">
+
+        Next ▶
+
+    </button>
+
+</footer>
+
+<!-- Celebration Popup -->
+
+<div id="rewardModal" class="reward-modal">
+
+    <div class="reward-card">
+
+        <h1>
+
+            🌟 Excellent!
+
+        </h1>
+
+        <p id="rewardText">
+
+            Great Job!
+
+        </p>
+
+        <button id="continueBtn">
+
+            Continue
+
+        </button>
+
+    </div>
+
+</div>
+
+<script src="../js/paint/paint.js"></script>
+<script src="../js/paint/assessment.js"></script>
+<script src="../js/paint/canvasManager.js"></script>
+<script src="../js/paint/config.js"></script>
+<script src="../js/paint/guidedDrawing.js"></script>
+<script src="../js/paint/lessonManager.js"></script>
+<script src="../js/paint/rewardManager.js"></script>
+<script src="../js/paint/shapeManager.js"></script>
+<script src="../js/paint/storageManager.js"></script>
+<script src="../js/paint/toolManager.js"></script>
+<script src="../js/paint/uiManager.js"></script>
+
+</body>
+
+</html>
