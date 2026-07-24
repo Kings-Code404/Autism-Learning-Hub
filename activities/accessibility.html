@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Accessibility | Autism Learning Hub</title>
+
+    <link rel="stylesheet"
+          href="../css/reset.css">
+
+    <link rel="stylesheet"
+          href="../css/variables.css">
+
+    <link rel="stylesheet"
+          href="../css/style.css">
+
+    <link rel="stylesheet"
+          href="../css/responsive.css">
+
+    <link rel="stylesheet"
+          href="../css/accessibility.css">
+
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+          rel="stylesheet">
+
+</head>
+
+<body>
+
+<header class="accessibility-header">
+
+    <div class="header-left">
+
+        <a href="../dashboard.html"
+           class="back-btn">
+
+            ← Dashboard
+
+        </a>
+
+        <h1>
+
+            ♿ Accessibility Center
+
+        </h1>
+
+    </div>
+
+    <div class="header-right">
+
+        <button id="saveAccessibility">
+
+            💾 Save Settings
+
+        </button>
+
+    </div>
+
+</header>
+
+<main class="accessibility-page">
+
+    <!-- Hero -->
+
+    <section class="hero-section">
+
+        <div class="hero-card">
+
+            <h2>
+
+                Accessibility Settings
+
+            </h2>
+
+            <p>
+
+                Customize the Autism Learning Hub to suit every learner with visual, motor, hearing, and cognitive accessibility features.
+
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- Accessibility Score -->
+
+    <section class="score-section">
+
+        <div class="score-card">
+
+            <h3>
+
+                Accessibility Score
+
+            </h3>
+
+            <div class="score-circle">
+
+                <span id="accessibilityScore">
+
+                    100%
+
+                </span>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Settings Grid -->
+
+    <section class="settings-grid">
+
+        <div class="setting-card">
+
+            <h3>
+
+                🔍 Large Text
+
+            </h3>
+
+            <label class="switch">
+
+                <input
+                    type="checkbox"
+                    id="largeText">
+
+                <span class="slider"></span>
+
+            </label>
+
+        </div>
+
+        <div class="setting-card">
+
+            <h3>
+
+                🔘 Large Buttons
+
+            </h3>
+
+            <label class="switch">
+
+                <input
+                    type="checkbox"
+                    id="largeButtons">
+
+                <span class="slider"></span>
+
+            </label>
+
+        </div>
+
+        <div class="setting-card">
+
+            <h3>
+
+                🌙 High Contrast
+
+            </h3>
+
+            <label class="switch">
+
+                <input
+                    type="checkbox"
+                    id="highContrast">
+
+                <span class="slider"></span>
+
+            </label>
+
+        </div>
+
+        <div class="setting-card">
+
+            <h3>
+
+                🎨 Color Blind Mode
+
+            </h3>
+
+            <label class="switch">
+
+                <input
+                    type="checkbox"
+                    id="colorBlind">
+
+                <span class="slider"></span>
+
+            </label>
+
+        </div>
+
+        <div class="setting-card">
+
+            <h3>
+
+                🔇 Reduce Animation
+
+            </h3>
+
+            <label class="switch">
+
+                <input
+                    type="checkbox"
+                    id="reduceMotion">
+
+                <span class="slider"></span>
+
+            </label>
+
+        </div>
+
+        <div class="setting-card">
+
+            <h3>
+
+                🔊 Voice Instructions
+
+            </h3>
+
+            <label class="switch">
+
+                <input
+                    type="checkbox"
+                    id="voiceInstructions">
+
+                <span class="slider"></span>
+
+            </label>
+
+        </div>
+
+    </section>
+
+    <!-- Font Controls -->
+
+    <section class="control-section">
+
+        <h2>
+
+            Font Size
+
+        </h2>
+
+        <input
+            type="range"
+            id="fontSize"
+
+            min="14"
+
+            max="30"
+
+            value="18">
+
+        <span id="fontValue">
+
+            18px
+
+        </span>
+
+    </section>
+
+    <!-- Voice Controls -->
+
+    <section class="control-section">
+
+        <h2>
+
+            Voice Controls
+
+        </h2>
+
+        <div class="button-group">
+
+            <button id="playVoice">
+
+                ▶ Play
+
+            </button>
+
+            <button id="pauseVoice">
+
+                ⏸ Pause
+
+            </button>
+
+            <button id="stopVoice">
+
+                ⏹ Stop
+
+            </button>
+
+        </div>
+
+    </section>
+        <!-- ==================================
+         KEYBOARD NAVIGATION
+    =================================== -->
+
+    <section class="control-section">
+
+        <h2>
+
+            ⌨ Keyboard Navigation
+
+        </h2>
+
+        <div class="button-group">
+
+            <button id="enableKeyboard">
+
+                Enable
+
+            </button>
+
+            <button id="disableKeyboard">
+
+                Disable
+
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- ==================================
+         FOCUS INDICATOR
+    =================================== -->
+
+    <section class="control-section">
+
+        <h2>
+
+            🎯 Focus Indicator
+
+        </h2>
+
+        <label class="switch">
+
+            <input
+                type="checkbox"
+                id="focusIndicator">
+
+            <span class="slider"></span>
+
+        </label>
+
+    </section>
+
+    <!-- ==================================
+         DYSLEXIA FRIENDLY FONT
+    =================================== -->
+
+    <section class="control-section">
+
+        <h2>
+
+            📖 Dyslexia Friendly Font
+
+        </h2>
+
+        <label class="switch">
+
+            <input
+                type="checkbox"
+                id="dyslexiaFont">
+
+            <span class="slider"></span>
+
+        </label>
+
+    </section>
+
+    <!-- ==================================
+         READING GUIDE
+    =================================== -->
+
+    <section class="control-section">
+
+        <h2>
+
+            📑 Reading Guide
+
+        </h2>
+
+        <label class="switch">
+
+            <input
+                type="checkbox"
+                id="readingGuide">
+
+            <span class="slider"></span>
+
+        </label>
+
+    </section>
+
+    <!-- ==================================
+         ACCESSIBILITY TIPS
+    =================================== -->
+
+    <section class="tips-section">
+
+        <h2>
+
+            💡 Accessibility Tips
+
+        </h2>
+
+        <ul>
+
+            <li>
+
+                Use larger text for improved readability.
+
+            </li>
+
+            <li>
+
+                Enable voice instructions for audio guidance.
+
+            </li>
+
+            <li>
+
+                Turn on high contrast for better visibility.
+
+            </li>
+
+            <li>
+
+                Reduce animations if motion is distracting.
+
+            </li>
+
+            <li>
+
+                Navigate using the keyboard with the Tab key.
+
+            </li>
+
+        </ul>
+
+    </section>
+
+    <!-- ==================================
+         ACTION BUTTONS
+    =================================== -->
+
+    <section class="action-section">
+
+        <button id="resetAccessibility">
+
+            🔄 Reset Settings
+
+        </button>
+
+        <button id="saveSettings">
+
+            💾 Save Settings
+
+        </button>
+
+    </section>
+
+</main>
+
+<script src="../js/accessibility/accessibilityStorage.js"></script>
+
+<script src="../js/accessibility/voiceManager.js"></script>
+
+<script src="../js/accessibility/keyboardManager.js"></script>
+
+<script src="../js/accessibility/contrastManager.js"></script>
+
+<script src="../js/accessibility/accessibility.js"></script>
+
+</body>
+
+</html>

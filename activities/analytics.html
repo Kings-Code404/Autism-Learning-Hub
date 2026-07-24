@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Progress Analytics | Autism Learning Hub</title>
+
+    <link rel="stylesheet"
+          href="../css/reset.css">
+
+    <link rel="stylesheet"
+          href="../css/variables.css">
+
+    <link rel="stylesheet"
+          href="../css/style.css">
+
+    <link rel="stylesheet"
+          href="../css/responsive.css">
+
+    <link rel="stylesheet"
+          href="../css/analytics.css">
+
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+          rel="stylesheet">
+
+    <!-- Chart.js -->
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+
+<body>
+
+<header class="analytics-header">
+
+    <div class="header-left">
+
+        <a href="../dashboard.html"
+           class="back-btn">
+
+            ← Dashboard
+
+        </a>
+
+        <h1>
+
+            📊 Progress Analytics
+
+        </h1>
+
+    </div>
+
+    <div class="header-right">
+
+        <button id="refreshAnalytics">
+
+            🔄 Refresh
+
+        </button>
+
+    </div>
+
+</header>
+
+<main class="analytics-page">
+
+    <!-- Hero -->
+
+    <section class="analytics-hero">
+
+        <div class="hero-card">
+
+            <h2>
+
+                Student Performance Analytics
+
+            </h2>
+
+            <p>
+
+                Monitor learning progress, activity completion, rewards, accuracy, and performance trends in one place.
+
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- Overview -->
+
+    <section class="overview-grid">
+
+        <div class="overview-card">
+
+            <span>👦</span>
+
+            <h3>Total Students</h3>
+
+            <h2 id="analyticsStudents">
+
+                0
+
+            </h2>
+
+        </div>
+
+        <div class="overview-card">
+
+            <span>⭐</span>
+
+            <h3>Total Stars</h3>
+
+            <h2 id="analyticsStars">
+
+                0
+
+            </h2>
+
+        </div>
+
+        <div class="overview-card">
+
+            <span>🏆</span>
+
+            <h3>Total Rewards</h3>
+
+            <h2 id="analyticsRewards">
+
+                0
+
+            </h2>
+
+        </div>
+
+        <div class="overview-card">
+
+            <span>📈</span>
+
+            <h3>Average Progress</h3>
+
+            <h2 id="analyticsProgress">
+
+                0%
+
+            </h2>
+
+        </div>
+
+    </section>
+
+    <!-- Progress Charts -->
+
+    <section class="chart-section">
+
+        <div class="section-title">
+
+            <h2>
+
+                📈 Progress Overview
+
+            </h2>
+
+        </div>
+
+        <div class="chart-grid">
+
+            <div class="chart-card">
+
+                <canvas id="progressChart">
+
+                </canvas>
+
+            </div>
+
+            <div class="chart-card">
+
+                <canvas id="starsChart">
+
+                </canvas>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Module Analytics -->
+
+    <section class="chart-section">
+
+        <div class="section-title">
+
+            <h2>
+
+                📚 Module Performance
+
+            </h2>
+
+        </div>
+
+        <div class="chart-grid">
+
+            <div class="chart-card">
+
+                <canvas id="moduleChart">
+
+                </canvas>
+
+            </div>
+
+            <div class="chart-card">
+
+                <canvas id="accuracyChart">
+
+                </canvas>
+
+            </div>
+
+        </div>
+
+    </section>
+        <!-- ==================================
+         REPORTS
+    =================================== -->
+
+    <section class="report-section">
+
+        <div class="section-title">
+
+            <h2>
+
+                📅 Reports
+
+            </h2>
+
+        </div>
+
+        <div class="report-grid">
+
+            <div class="report-card">
+
+                <h3>
+
+                    Today's Progress
+
+                </h3>
+
+                <h2 id="todayProgress">
+
+                    0%
+
+                </h2>
+
+            </div>
+
+            <div class="report-card">
+
+                <h3>
+
+                    Weekly Progress
+
+                </h3>
+
+                <h2 id="weeklyProgress">
+
+                    0%
+
+                </h2>
+
+            </div>
+
+            <div class="report-card">
+
+                <h3>
+
+                    Monthly Progress
+
+                </h3>
+
+                <h2 id="monthlyProgress">
+
+                    0%
+
+                </h2>
+
+            </div>
+
+            <div class="report-card">
+
+                <h3>
+
+                    Overall Accuracy
+
+                </h3>
+
+                <h2 id="overallAccuracy">
+
+                    0%
+
+                </h2>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ==================================
+         TOP STUDENTS
+    =================================== -->
+
+    <section class="leaderboard-section">
+
+        <div class="section-title">
+
+            <h2>
+
+                🏆 Top Performing Students
+
+            </h2>
+
+        </div>
+
+        <div id="leaderboard"
+
+             class="leaderboard">
+
+        </div>
+
+    </section>
+
+    <!-- ==================================
+         ANALYTICS TABLE
+    =================================== -->
+
+    <section class="table-section">
+
+        <div class="section-title">
+
+            <h2>
+
+                📋 Student Analytics
+
+            </h2>
+
+        </div>
+
+        <div class="table-wrapper">
+
+            <table>
+
+                <thead>
+
+                    <tr>
+
+                        <th>
+
+                            Student
+
+                        </th>
+
+                        <th>
+
+                            Mouse
+
+                        </th>
+
+                        <th>
+
+                            Paint
+
+                        </th>
+
+                        <th>
+
+                            Typing
+
+                        </th>
+
+                        <th>
+
+                            Listening
+
+                        </th>
+
+                        <th>
+
+                            Stars
+
+                        </th>
+
+                        <th>
+
+                            Accuracy
+
+                        </th>
+
+                    </tr>
+
+                </thead>
+
+                <tbody id="analyticsTable">
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </section>
+
+    <!-- ==================================
+         ACTION BUTTONS
+    =================================== -->
+
+    <section class="action-section">
+
+        <div class="section-title">
+
+            <h2>
+
+                ⚙ Analytics Actions
+
+            </h2>
+
+        </div>
+
+        <div class="action-buttons">
+
+            <button id="exportAnalytics">
+
+                📤 Export Analytics
+
+            </button>
+
+            <button id="printAnalytics">
+
+                🖨 Print Analytics
+
+            </button>
+
+            <button id="resetAnalytics">
+
+                🔄 Reset Analytics
+
+            </button>
+
+        </div>
+
+    </section>
+
+</main>
+
+<script src="../js/teacher/studentStorage.js"></script>
+
+<script src="../js/analytics/chartManager.js"></script>
+
+<script src="../js/analytics/tableManager.js"></script>
+
+<script src="../js/analytics/reportManager.js"></script>
+
+<script src="../js/analytics/analytics.js"></script>
+
+</body>
+
+</html>

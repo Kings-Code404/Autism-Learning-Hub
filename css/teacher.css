@@ -1,0 +1,1342 @@
+/* =====================================================
+   TEACHER DASHBOARD
+   Autism Learning Hub
+=====================================================*/
+
+/* =====================================================
+   PAGE
+===================================================== */
+
+.teacher-page{
+
+    width:100%;
+
+    max-width:1400px;
+
+    margin:auto;
+
+    padding:30px;
+
+}
+
+/* =====================================================
+   HEADER
+===================================================== */
+
+.teacher-header{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:20px 40px;
+
+    background:linear-gradient(
+
+        135deg,
+
+        #2563EB,
+
+        #3B82F6
+
+    );
+
+    color:#fff;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.12);
+
+}
+
+.header-left{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:20px;
+
+}
+
+.header-left h1{
+
+    font-size:32px;
+
+    font-weight:700;
+
+}
+
+.header-right{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+}
+
+.back-btn{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    padding:12px 22px;
+
+    background:#fff;
+
+    color:#2563EB;
+
+    border-radius:12px;
+
+    text-decoration:none;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+.back-btn:hover{
+
+    transform:translateY(-3px);
+
+}
+
+#refreshTeacher{
+
+    padding:12px 24px;
+
+    border:none;
+
+    border-radius:12px;
+
+    background:#FACC15;
+
+    color:#1E293B;
+
+    font-size:16px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+#refreshTeacher:hover{
+
+    transform:scale(1.05);
+
+}
+
+/* =====================================================
+   HERO
+===================================================== */
+
+.teacher-hero{
+
+    margin-top:35px;
+
+}
+
+.hero-card{
+
+    background:linear-gradient(
+
+        135deg,
+
+        #60A5FA,
+
+        #2563EB,
+
+        #4F46E5
+
+    );
+
+    color:#fff;
+
+    border-radius:24px;
+
+    padding:60px;
+
+    text-align:center;
+
+    box-shadow:0 20px 40px rgba(37,99,235,.18);
+
+}
+
+.hero-card h2{
+
+    font-size:42px;
+
+    margin-bottom:18px;
+
+}
+
+.hero-card p{
+
+    max-width:700px;
+
+    margin:auto;
+
+    font-size:19px;
+
+    line-height:1.8;
+
+}
+
+/* =====================================================
+   SECTION TITLE
+===================================================== */
+
+.section-title{
+
+    margin:50px 0 25px;
+
+}
+
+.section-title h2{
+
+    font-size:32px;
+
+    color:#1E293B;
+
+}
+
+.section-title p{
+
+    margin-top:8px;
+
+    color:#64748B;
+
+}
+
+/* =====================================================
+   STATISTICS
+===================================================== */
+
+.teacher-stats{
+
+    margin-top:40px;
+
+    display:grid;
+
+    grid-template-columns:
+
+        repeat(
+
+            auto-fit,
+
+            minmax(250px,1fr)
+
+        );
+
+    gap:25px;
+
+}
+
+.stat-card{
+
+    background:#fff;
+
+    padding:30px;
+
+    border-radius:22px;
+
+    text-align:center;
+
+    box-shadow:0 12px 25px rgba(0,0,0,.08);
+
+    transition:.35s;
+
+}
+
+.stat-card:hover{
+
+    transform:translateY(-8px);
+
+}
+
+.stat-card span{
+
+    display:block;
+
+    font-size:48px;
+
+    margin-bottom:15px;
+
+}
+
+.stat-card h3{
+
+    color:#64748B;
+
+    font-size:18px;
+
+    margin-bottom:12px;
+
+}
+
+.stat-card h2{
+
+    color:#2563EB;
+
+    font-size:38px;
+
+    font-weight:700;
+
+}
+
+/* =====================================================
+   STUDENT MANAGEMENT
+===================================================== */
+
+.student-management{
+
+    margin-top:60px;
+
+}
+
+.management-actions{
+
+    display:flex;
+
+    gap:20px;
+
+    flex-wrap:wrap;
+
+    margin-bottom:30px;
+
+}
+
+.management-actions button{
+
+    padding:15px 28px;
+
+    border:none;
+
+    border-radius:14px;
+
+    background:#2563EB;
+
+    color:#fff;
+
+    font-size:16px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+    box-shadow:0 10px 20px rgba(37,99,235,.18);
+
+}
+
+.management-actions button:hover{
+
+    transform:translateY(-4px);
+
+}
+
+#deleteStudent{
+
+    background:#EF4444;
+
+}
+
+#deleteStudent:hover{
+
+    background:#DC2626;
+
+}
+
+#editStudent{
+
+    background:#F59E0B;
+
+}
+
+#editStudent:hover{
+
+    background:#D97706;
+
+}
+
+#addStudent{
+
+    background:#22C55E;
+
+}
+
+#addStudent:hover{
+
+    background:#16A34A;
+
+}
+
+/* =====================================================
+   STUDENT LIST
+===================================================== */
+
+.student-list{
+
+    display:grid;
+
+    grid-template-columns:
+
+    repeat(auto-fit,minmax(280px,1fr));
+
+    gap:25px;
+
+}
+
+.student-card{
+
+    background:#fff;
+
+    border-radius:22px;
+
+    padding:25px;
+
+    text-align:center;
+
+    box-shadow:0 12px 25px rgba(0,0,0,.08);
+
+    transition:.35s;
+
+}
+
+.student-card:hover{
+
+    transform:translateY(-8px);
+
+}
+
+.student-card img{
+
+    width:100px;
+
+    height:100px;
+
+    object-fit:cover;
+
+    border-radius:50%;
+
+    border:5px solid #DBEAFE;
+
+    margin-bottom:20px;
+
+}
+
+.student-card h3{
+
+    font-size:22px;
+
+    color:#1E293B;
+
+    margin-bottom:8px;
+
+}
+
+.student-card p{
+
+    color:#64748B;
+
+    margin-bottom:15px;
+
+    line-height:1.6;
+
+}
+
+.student-card .student-stars{
+
+    display:inline-block;
+
+    padding:10px 20px;
+
+    background:#FEF3C7;
+
+    color:#B45309;
+
+    border-radius:30px;
+
+    font-weight:600;
+
+}
+
+/* =====================================================
+   ACTIVITY ASSIGNMENT
+===================================================== */
+
+.activity-assignment{
+
+    margin-top:60px;
+
+}
+
+.assignment-card{
+
+    background:#fff;
+
+    padding:35px;
+
+    border-radius:22px;
+
+    box-shadow:0 12px 25px rgba(0,0,0,.08);
+
+    display:grid;
+
+    grid-template-columns:
+
+    repeat(auto-fit,minmax(250px,1fr));
+
+    gap:25px;
+
+    align-items:end;
+
+}
+
+.form-group{
+
+    display:flex;
+
+    flex-direction:column;
+
+}
+
+.form-group label{
+
+    margin-bottom:10px;
+
+    font-size:16px;
+
+    font-weight:600;
+
+    color:#334155;
+
+}
+
+.form-group select,
+
+.form-group input{
+
+    width:100%;
+
+    padding:15px;
+
+    border:2px solid #E5E7EB;
+
+    border-radius:12px;
+
+    font-size:16px;
+
+    transition:.3s;
+
+    outline:none;
+
+}
+
+.form-group select:focus,
+
+.form-group input:focus{
+
+    border-color:#2563EB;
+
+    box-shadow:0 0 0 4px rgba(37,99,235,.15);
+
+}
+
+#assignActivity{
+
+    padding:16px;
+
+    border:none;
+
+    border-radius:14px;
+
+    background:#22C55E;
+
+    color:#fff;
+
+    font-size:17px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+    height:54px;
+
+}
+
+#assignActivity:hover{
+
+    transform:translateY(-4px);
+
+    background:#16A34A;
+
+}
+
+/* =====================================================
+   STUDENT PROGRESS TABLE
+===================================================== */
+
+.progress-section{
+
+    margin-top:60px;
+
+}
+
+.table-wrapper{
+
+    background:#fff;
+
+    border-radius:22px;
+
+    overflow-x:auto;
+
+    box-shadow:0 12px 25px rgba(0,0,0,.08);
+
+}
+
+table{
+
+    width:100%;
+
+    border-collapse:collapse;
+
+    min-width:900px;
+
+}
+
+thead{
+
+    background:#2563EB;
+
+    color:#fff;
+
+}
+
+thead th{
+
+    padding:20px;
+
+    text-align:left;
+
+    font-size:16px;
+
+    font-weight:600;
+
+}
+
+tbody tr{
+
+    transition:.3s;
+
+}
+
+tbody tr:nth-child(even){
+
+    background:#F8FAFC;
+
+}
+
+tbody tr:hover{
+
+    background:#DBEAFE;
+
+}
+
+tbody td{
+
+    padding:18px 20px;
+
+    border-bottom:1px solid #E2E8F0;
+
+    color:#334155;
+
+    font-size:15px;
+
+}
+
+/* =====================================================
+   STATUS BADGES
+===================================================== */
+
+.status{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    padding:6px 14px;
+
+    border-radius:30px;
+
+    font-size:13px;
+
+    font-weight:600;
+
+}
+
+.status.completed{
+
+    background:#DCFCE7;
+
+    color:#15803D;
+
+}
+
+.status.pending{
+
+    background:#FEE2E2;
+
+    color:#DC2626;
+
+}
+
+.status.progress{
+
+    background:#FEF3C7;
+
+    color:#B45309;
+
+}
+
+/* =====================================================
+   PROGRESS BAR
+===================================================== */
+
+.progress-bar{
+
+    width:100%;
+
+    height:10px;
+
+    background:#E5E7EB;
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+}
+
+.progress-fill{
+
+    height:100%;
+
+    width:0;
+
+    background:linear-gradient(
+
+        90deg,
+
+        #22C55E,
+
+        #16A34A
+
+    );
+
+    border-radius:20px;
+
+    transition:width .5s ease;
+
+}
+
+/* =====================================================
+   REWARD CONTROLS
+===================================================== */
+
+.reward-controls{
+
+    margin-top:60px;
+
+}
+
+.reward-buttons{
+
+    display:flex;
+
+    gap:20px;
+
+    flex-wrap:wrap;
+
+}
+
+.reward-buttons button{
+
+    flex:1;
+
+    min-width:220px;
+
+    padding:18px;
+
+    border:none;
+
+    border-radius:16px;
+
+    color:#fff;
+
+    font-size:17px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+#giveStars{
+
+    background:#F59E0B;
+
+}
+
+#giveBadge{
+
+    background:#3B82F6;
+
+}
+
+#giveTrophy{
+
+    background:#8B5CF6;
+
+}
+
+.reward-buttons button:hover{
+
+    transform:translateY(-5px);
+
+    filter:brightness(1.08);
+
+}
+
+/* =====================================================
+   ANALYTICS
+===================================================== */
+
+.analytics-preview{
+
+    margin-top:60px;
+
+}
+
+.analytics-grid{
+
+    display:grid;
+
+    grid-template-columns:
+
+    repeat(auto-fit,minmax(240px,1fr));
+
+    gap:25px;
+
+}
+
+.analytics-card{
+
+    background:#fff;
+
+    padding:30px;
+
+    border-radius:22px;
+
+    text-align:center;
+
+    box-shadow:0 12px 25px rgba(0,0,0,.08);
+
+    transition:.3s;
+
+}
+
+.analytics-card:hover{
+
+    transform:translateY(-8px);
+
+}
+
+.analytics-card h3{
+
+    color:#64748B;
+
+    margin-bottom:15px;
+
+    font-size:18px;
+
+}
+
+.analytics-card h2{
+
+    font-size:38px;
+
+    color:#2563EB;
+
+    font-weight:700;
+
+}
+
+/* =====================================================
+   REPORT SECTION
+===================================================== */
+
+.report-section{
+
+    margin-top:60px;
+
+}
+
+.report-buttons{
+
+    display:flex;
+
+    flex-wrap:wrap;
+
+    gap:20px;
+
+}
+
+.report-buttons button{
+
+    flex:1;
+
+    min-width:220px;
+
+    padding:18px;
+
+    border:none;
+
+    border-radius:16px;
+
+    color:#fff;
+
+    font-size:17px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+    box-shadow:0 12px 20px rgba(0,0,0,.10);
+
+}
+
+#exportReport{
+
+    background:#2563EB;
+
+}
+
+#printReport{
+
+    background:#10B981;
+
+}
+
+#resetProgress{
+
+    background:#EF4444;
+
+}
+
+.report-buttons button:hover{
+
+    transform:translateY(-5px);
+
+    box-shadow:0 18px 28px rgba(0,0,0,.15);
+
+}
+
+/* =====================================================
+   DARK MODE
+===================================================== */
+
+body.dark-mode{
+
+    background:#0F172A;
+
+    color:#F8FAFC;
+
+}
+
+body.dark-mode .stat-card,
+
+body.dark-mode .student-card,
+
+body.dark-mode .assignment-card,
+
+body.dark-mode .analytics-card,
+
+body.dark-mode .table-wrapper{
+
+    background:#1E293B;
+
+    color:#F8FAFC;
+
+}
+
+body.dark-mode table{
+
+    color:#F8FAFC;
+
+}
+
+body.dark-mode tbody tr:nth-child(even){
+
+    background:#334155;
+
+}
+
+body.dark-mode tbody tr:hover{
+
+    background:#475569;
+
+}
+
+body.dark-mode .section-title h2{
+
+    color:#F8FAFC;
+
+}
+
+body.dark-mode .section-title p,
+
+body.dark-mode .student-card p,
+
+body.dark-mode .analytics-card h3{
+
+    color:#CBD5E1;
+
+}
+
+body.dark-mode .form-group label{
+
+    color:#F8FAFC;
+
+}
+
+body.dark-mode .form-group select,
+
+body.dark-mode .form-group input{
+
+    background:#334155;
+
+    color:#F8FAFC;
+
+    border-color:#475569;
+
+}
+
+/* =====================================================
+   ANIMATIONS
+===================================================== */
+
+@keyframes fadeIn{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(20px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+.teacher-page section{
+
+    animation:fadeIn .6s ease;
+
+}
+
+@keyframes pulse{
+
+    0%{
+
+        transform:scale(1);
+
+    }
+
+    50%{
+
+        transform:scale(1.05);
+
+    }
+
+    100%{
+
+        transform:scale(1);
+
+    }
+
+}
+
+.stat-card:hover span,
+
+.analytics-card:hover h2{
+
+    animation:pulse .8s ease;
+
+}
+
+/* =====================================================
+   TABLET
+===================================================== */
+
+@media(max-width:992px){
+
+    .teacher-header{
+
+        flex-direction:column;
+
+        gap:20px;
+
+        text-align:center;
+
+    }
+
+    .hero-card{
+
+        padding:40px 25px;
+
+    }
+
+    .hero-card h2{
+
+        font-size:34px;
+
+    }
+
+    .teacher-page{
+
+        padding:20px;
+
+    }
+
+    .management-actions,
+
+    .reward-buttons,
+
+    .report-buttons{
+
+        flex-direction:column;
+
+    }
+
+}
+
+/* =====================================================
+   MOBILE
+===================================================== */
+
+@media(max-width:768px){
+
+    .header-left{
+
+        flex-direction:column;
+
+        gap:15px;
+
+    }
+
+    .header-left h1{
+
+        font-size:26px;
+
+        text-align:center;
+
+    }
+
+    .hero-card h2{
+
+        font-size:28px;
+
+    }
+
+    .hero-card p{
+
+        font-size:16px;
+
+    }
+
+    .teacher-stats{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .student-list{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .analytics-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+    table{
+
+        min-width:700px;
+
+    }
+
+    .assignment-card{
+
+        grid-template-columns:1fr;
+
+    }
+
+}
+
+/* =====================================================
+   SMALL MOBILE
+===================================================== */
+
+@media(max-width:480px){
+
+    .teacher-page{
+
+        padding:15px;
+
+    }
+
+    .hero-card{
+
+        padding:30px 20px;
+
+    }
+
+    .stat-card,
+
+    .analytics-card,
+
+    .student-card{
+
+        padding:20px;
+
+    }
+
+    .management-actions button,
+
+    .reward-buttons button,
+
+    .report-buttons button,
+
+    #assignActivity{
+
+        width:100%;
+
+    }
+
+}
+
+/* =====================================================
+   PRINT
+===================================================== */
+
+@media print{
+
+    .teacher-header,
+
+    .management-actions,
+
+    .reward-buttons,
+
+    .report-buttons,
+
+    #refreshTeacher{
+
+        display:none;
+
+    }
+
+    body{
+
+        background:#fff;
+
+    }
+
+    .teacher-page{
+
+        max-width:100%;
+
+        padding:0;
+
+    }
+
+    .stat-card,
+
+    .analytics-card,
+
+    .student-card{
+
+        box-shadow:none;
+
+        border:1px solid #ccc;
+
+    }
+
+}
+
+/* =====================================================
+   UTILITIES
+===================================================== */
+
+.hidden{
+
+    display:none !important;
+
+}
+
+.text-center{
+
+    text-align:center;
+
+}
+
+.mt-20{
+
+    margin-top:20px;
+
+}
+
+.mb-20{
+
+    margin-bottom:20px;
+
+}
+
+.rounded{
+
+    border-radius:16px;
+
+}
+
+.shadow{
+
+    box-shadow:0 10px 20px rgba(0,0,0,.10);
+
+}

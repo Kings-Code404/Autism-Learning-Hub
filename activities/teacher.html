@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Teacher Dashboard | Autism Learning Hub</title>
+
+    <link rel="stylesheet"
+          href="../css/reset.css">
+
+    <link rel="stylesheet"
+          href="../css/variables.css">
+
+    <link rel="stylesheet"
+          href="../css/style.css">
+
+    <link rel="stylesheet"
+          href="../css/responsive.css">
+
+    <link rel="stylesheet"
+          href="../css/teacher.css">
+
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+          rel="stylesheet">
+
+</head>
+
+<body>
+
+<header class="teacher-header">
+
+    <div class="header-left">
+
+        <a href="../dashboard.html"
+           class="back-btn">
+
+            ← Dashboard
+
+        </a>
+
+        <h1>
+
+            👨‍🏫 Teacher Dashboard
+
+        </h1>
+
+    </div>
+
+    <div class="header-right">
+
+        <button id="refreshTeacher">
+
+            🔄 Refresh
+
+        </button>
+
+    </div>
+
+</header>
+
+<main class="teacher-page">
+
+    <!-- Hero -->
+
+    <section class="teacher-hero">
+
+        <div class="hero-card">
+
+            <h2>
+
+                Welcome Teacher
+
+            </h2>
+
+            <p>
+
+                Manage students, assign activities, monitor progress, and generate reports from one dashboard.
+
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- Statistics -->
+
+    <section class="teacher-stats">
+
+        <div class="stat-card">
+
+            <span>👦</span>
+
+            <h3>Total Students</h3>
+
+            <h2 id="studentCount">
+
+                0
+
+            </h2>
+
+        </div>
+
+        <div class="stat-card">
+
+            <span>📚</span>
+
+            <h3>Activities Assigned</h3>
+
+            <h2 id="activityCount">
+
+                0
+
+            </h2>
+
+        </div>
+
+        <div class="stat-card">
+
+            <span>⭐</span>
+
+            <h3>Total Stars</h3>
+
+            <h2 id="teacherStars">
+
+                0
+
+            </h2>
+
+        </div>
+
+        <div class="stat-card">
+
+            <span>🏆</span>
+
+            <h3>Total Rewards</h3>
+
+            <h2 id="teacherRewards">
+
+                0
+
+            </h2>
+
+        </div>
+
+    </section>
+
+    <!-- Student Management -->
+
+    <section class="student-management">
+
+        <div class="section-title">
+
+            <h2>
+
+                👦 Student Management
+
+            </h2>
+
+        </div>
+
+        <div class="management-actions">
+
+            <button id="addStudent">
+
+                ➕ Add Student
+
+            </button>
+
+            <button id="editStudent">
+
+                ✏️ Edit Student
+
+            </button>
+
+            <button id="deleteStudent">
+
+                🗑 Delete Student
+
+            </button>
+
+        </div>
+
+        <div id="studentList"
+             class="student-list">
+
+        </div>
+
+    </section>
+        <!-- ==================================
+         Activity Assignment
+    =================================== -->
+
+    <section class="activity-assignment">
+
+        <div class="section-title">
+
+            <h2>
+
+                📚 Assign Activities
+
+            </h2>
+
+        </div>
+
+        <div class="assignment-card">
+
+            <div class="form-group">
+
+                <label>
+
+                    Select Student
+
+                </label>
+
+                <select id="studentSelect">
+
+                    <option value="">
+
+                        Choose Student
+
+                    </option>
+
+                </select>
+
+            </div>
+
+            <div class="form-group">
+
+                <label>
+
+                    Select Module
+
+                </label>
+
+                <select id="moduleSelect">
+
+                    <option value="mouse">
+
+                        Mouse Learning
+
+                    </option>
+
+                    <option value="paint">
+
+                        Paint Learning
+
+                    </option>
+
+                    <option value="keyboard">
+
+                        Typing Learning
+
+                    </option>
+
+                    <option value="listening">
+
+                        Listening Module
+
+                    </option>
+
+                </select>
+
+            </div>
+
+            <button id="assignActivity">
+
+                ✅ Assign Activity
+
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- ==================================
+         Student Progress
+    =================================== -->
+
+    <section class="progress-section">
+
+        <div class="section-title">
+
+            <h2>
+
+                📈 Student Progress
+
+            </h2>
+
+        </div>
+
+        <div class="table-wrapper">
+
+            <table>
+
+                <thead>
+
+                    <tr>
+
+                        <th>
+
+                            Student
+
+                        </th>
+
+                        <th>
+
+                            Mouse
+
+                        </th>
+
+                        <th>
+
+                            Paint
+
+                        </th>
+
+                        <th>
+
+                            Typing
+
+                        </th>
+
+                        <th>
+
+                            Listening
+
+                        </th>
+
+                        <th>
+
+                            Stars
+
+                        </th>
+
+                    </tr>
+
+                </thead>
+
+                <tbody id="progressTable">
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </section>
+
+    <!-- ==================================
+         Reward Controls
+    =================================== -->
+
+    <section class="reward-controls">
+
+        <div class="section-title">
+
+            <h2>
+
+                ⭐ Reward Controls
+
+            </h2>
+
+        </div>
+
+        <div class="reward-buttons">
+
+            <button id="giveStars">
+
+                ⭐ Give Stars
+
+            </button>
+
+            <button id="giveBadge">
+
+                🏅 Give Badge
+
+            </button>
+
+            <button id="giveTrophy">
+
+                🏆 Give Trophy
+
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- ==================================
+         Analytics Preview
+    =================================== -->
+
+    <section class="analytics-preview">
+
+        <div class="section-title">
+
+            <h2>
+
+                📊 Analytics Preview
+
+            </h2>
+
+        </div>
+
+        <div class="analytics-grid">
+
+            <div class="analytics-card">
+
+                <h3>
+
+                    Average Progress
+
+                </h3>
+
+                <h2 id="averageProgress">
+
+                    0%
+
+                </h2>
+
+            </div>
+
+            <div class="analytics-card">
+
+                <h3>
+
+                    Active Students
+
+                </h3>
+
+                <h2 id="activeStudents">
+
+                    0
+
+                </h2>
+
+            </div>
+
+            <div class="analytics-card">
+
+                <h3>
+
+                    Total Activities
+
+                </h3>
+
+                <h2 id="completedActivities">
+
+                    0
+
+                </h2>
+
+            </div>
+
+            <div class="analytics-card">
+
+                <h3>
+
+                    Success Rate
+
+                </h3>
+
+                <h2 id="successRate">
+
+                    0%
+
+                </h2>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ==================================
+         Reports
+    =================================== -->
+
+    <section class="report-section">
+
+        <div class="section-title">
+
+            <h2>
+
+                📤 Reports
+
+            </h2>
+
+        </div>
+
+        <div class="report-buttons">
+
+            <button id="exportReport">
+
+                📄 Export Report
+
+            </button>
+
+            <button id="printReport">
+
+                🖨 Print Report
+
+            </button>
+
+            <button id="resetProgress">
+
+                🔄 Reset Progress
+
+            </button>
+
+        </div>
+
+    </section>
+
+</main>
+
+<script src="../js/teacher/studentStorage.js"></script>
+
+<script src="../js/teacher/studentManager.js"></script>
+
+<script src="../js/teacher/activityManager.js"></script>
+
+<script src="../js/teacher/reportManager.js"></script>
+
+<script src="../js/teacher/teacher.js"></script>
+
+</body>
+
+</html>
